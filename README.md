@@ -15,7 +15,7 @@
 
 ## About Me
 
-Software Developer and Designer from Brazil with experience in DevOps and AI technologies. Currently pursuing a degree in Design and working at LEDS (Laboratory of Extension and Solutions Development) on the ConectaFAPES project.
+Currently pursuing a degree in Design and working at LEDS (Laboratory of Extension and Solutions Development) as a DevOps Service Desk and Automation with AI on the ConectaFAPES project.
 
 ## Technologies
 
